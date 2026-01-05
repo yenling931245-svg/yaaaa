@@ -1,0 +1,440 @@
+/* 基本重置與全域樣式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Header 導覽列 */
+.main-header {
+    height: 60px;
+    width: 100%;
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    height: 30px;
+}
+
+.hamburger-menu {
+    width: 24px;
+    height: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    position: fixed;
+    top: 8px;
+    right: 8px;
+    z-index: 1200;
+}
+
+.hamburger-menu span {
+    width: 100%;
+    height: 2px;
+    background-color: #FFFFFF;
+}
+
+/* Hero 主視覺 */
+.hero-section {
+    height: 900px;
+    background-image: url('圖片/首頁.jpeg');
+    background-size: 140% auto;
+    background-position: center;
+    margin-top: 60px;
+}
+
+.hero-overlay {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.8));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 140px;
+    font-weight: 900;
+    letter-spacing: 12px;
+    margin-bottom: 10px;
+    text-shadow: 0 6px 12px rgba(0,0,0,0.6);
+    -webkit-text-stroke: 1px rgba(0,0,0,0.15);
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #CCCCCC;
+}
+
+/* 內容區塊佈局 */
+.content-wrapper {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 100px 40px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 120px;
+    letter-spacing: 8px;
+}
+
+/* 成員卡片通用樣式 */
+.member-list {
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+}
+
+.member-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 60px;
+}
+
+.avatar-circle {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 1px solid #333;
+}
+
+.avatar-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Make clickable avatars darker on hover/focus (accessibility: keyboard focus too) */
+.avatar-clickable {
+    cursor: pointer;
+    transition: filter 0.18s ease, transform 0.12s ease;
+}
+.avatar-clickable:hover,
+.avatar-clickable:focus,
+.avatar-clickable:focus-visible {
+    filter: brightness(0.6);
+    transform: scale(1.02);
+}
+.avatar-clickable:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(255,255,255,0.06);
+    border-radius: 50%;
+}
+
+.member-info h3 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.member-info p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #BBBBBB;
+}
+
+/* 左右對齊切換 */
+.align-left {
+    justify-content: center;
+    padding-right: 15%;
+}
+
+.align-right {
+    justify-content: center;
+    padding-left: 15%;
+    text-align: right;
+}
+
+/* 頁尾 Footer */
+.main-footer {
+    background-color: #333333;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.main-footer h2 {
+    font-size: 56px;
+    letter-spacing: 20px;
+    margin-bottom: 40px;
+}
+
+.footer-logo img {
+    height: 50px;
+    filter: brightness(0) invert(1);
+}
+
+/* 響應式調整 (768px 以下) */
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 64px;
+        letter-spacing: 6px;
+        text-shadow: 0 3px 6px rgba(0,0,0,0.5);
+        -webkit-text-stroke: 0.5px rgba(0,0,0,0.12);
+    }
+
+    .section-title {
+        font-size: 32px;
+        margin-bottom: 60px;
+    }
+
+    .member-item {
+        flex-direction: column !important; /* 強制垂直排列 */
+        text-align: center !important;
+        gap: 20px;
+        padding: 0 !important;
+    }
+
+    .avatar-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .member-list {
+        gap: 80px;
+    }
+
+    .member-info h3 {
+        font-size: 28px;
+    }
+
+    .main-footer h2 {
+        font-size: 32px;
+        letter-spacing: 10px;
+    }
+}
+
+/* Top-left images */
+.top-left-images {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    z-index: 1101;
+}
+
+.top-left-images img {
+    height: 44px;
+    width: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+/* Smooth scrolling */
+html { scroll-behavior: smooth; }
+
+/* Slide-out side menu (from right) */
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease;
+    z-index: 1100;
+}
+.menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 280px;
+    background: rgba(0,0,0,0.8);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 1200;
+    display: flex;
+    align-items: center;
+    padding: 80px 20px;
+}
+.side-menu.open {
+    transform: translateX(0);
+}
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+}
+.side-link {
+    color: #FFFFFF;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+.side-link:hover {
+    background: rgba(255,255,255,0.06);
+}
+
+/* Image modal (bounty poster preview) */
+.image-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.75);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease;
+    z-index: 1400;
+}
+.image-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* When modal is open, nudge content upward a bit */
+.image-modal.active .image-modal-content {
+    /* moved down by 30% relative to previous -50vh → now -20vh */
+    transform: translateY(-20vh);
+}
+
+@media (max-width: 480px) {
+    .image-modal.active .image-modal-content {
+        /* moved down on mobile from -25vh → 5vh */
+        transform: translateY(5vh);
+    }
+}
+
+.image-modal-content {
+    max-width: 30%;
+    max-height: 50%;
+    min-width: 160px;
+    min-height: 140px;
+    position: relative;
+    transform: translateY(0);
+    transition: transform 0.28s cubic-bezier(.2,.9,.2,1);
+}
+
+/* Scale variations for modal content (e.g., scale-130 increases size by 30%) */
+.image-modal-content.scale-130 {
+    max-width: calc(30% * 1.3);
+    max-height: calc(50% * 1.3);
+    min-width: calc(160px * 1.3);
+    min-height: calc(140px * 1.3);
+}
+
+/* 160% scale (increase by 60%) */
+.image-modal-content.scale-160 {
+    max-width: calc(30% * 1.6);
+    max-height: calc(50% * 1.6);
+    min-width: calc(160px * 1.6);
+    min-height: calc(140px * 1.6);
+}
+
+/* 190% scale (increase by 90%) */
+.image-modal-content.scale-190 {
+    max-width: calc(30% * 1.9);
+    max-height: calc(50% * 1.9);
+    min-width: calc(160px * 1.9);
+    min-height: calc(140px * 1.9);
+}
+.image-modal img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    border-radius: 6px;
+}
+.image-modal-close {
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 50%;
+    width: 54px;
+    height: 54px;
+    font-size: 22px;
+    line-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+@media (max-width: 480px) {
+    .image-modal-content {
+        max-width: 70%;
+        max-height: 70%;
+    }
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.95);
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    border: none;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 1300;
+}
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.back-to-top:focus {
+    outline: 2px solid rgba(0,0,0,0.12);
+}
+@media (max-width: 480px) {
+    .back-to-top {
+        right: 12px;
+        bottom: 12px;
+        width: 46px;
+        height: 46px;
+    }
+}

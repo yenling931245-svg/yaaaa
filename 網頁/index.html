@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece - 航海王成員介紹</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-left-images">
+        <img src="圖片/two.jpg" alt="two.jpg">
+        <img src="圖片/one.png" alt="one.png">
+    </div>
+    <header class="main-header">
+        <div class="nav-container">
+            
+            <div class="hamburger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <nav class="side-nav">
+            <a href="#members" class="side-link">成員</a>
+            <a href="#end" class="side-link">航行終點</a>
+        </nav>
+    </aside>
+
+    <!-- Image modal for bounty posters -->
+    <div class="image-modal" id="imageModal" aria-hidden="true" role="dialog" aria-label="Image preview">
+        <div class="image-modal-content" role="document">
+            <button class="image-modal-close" id="imageModalClose" aria-label="關閉">&times;</button>
+            <img id="imageModalImg" src="" alt="">
+        </div>
+    </div>
+
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-text">
+                <h1>ONE PIECE</h1>
+                <p>成為我的夥伴吧！讓我們一起去航向偉大的航道！</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="content-wrapper">
+        <h2 id="members" class="section-title">成員</h2>
+
+        <div class="member-list">
+            <div class="member-item align-left">
+                <div class="avatar-circle">
+                    <img src="圖片/魯夫.JPG" alt="蒙其·D·魯夫" id="luffyAvatar" class="avatar-clickable" data-bounty="圖片/魯夫懸賞.jpg" role="button" tabindex="0">
+                </div>
+                <div class="member-info">
+                    <h3>蒙其·D·魯夫</h3>
+                    <p>草帽海賊團船長<br>橡膠果實能力者<br>夢想是成為海賊王</p>
+                </div>
+            </div>
+
+            <div class="member-item align-right">
+                <div class="member-info">
+                    <h3>羅羅亞·索隆</h3>
+                    <p>草帽海賊團劍士<br>三刀流使用者<br>世界第一大劍豪為目標</p>
+                </div>
+                <div class="avatar-circle">
+                    <img src="圖片/索隆.JPG" alt="羅羅亞·索隆" id="zoroAvatar" class="avatar-clickable" data-bounty="圖片/索隆懸賞.jpg" data-bounty-scale="1.9" role="button" tabindex="0">
+                </div>
+            </div>
+
+            <div class="member-item align-left">
+                <div class="avatar-circle">
+                    <img src="圖片/騙人布.JPG" alt="騙人布" class="avatar-clickable" data-bounty="圖片/騙人布懸賞.jpg" role="button" tabindex="0">
+                </div>
+                <div class="member-info">
+                    <h3>騙人布</h3>
+                    <p>草帽海賊團狙擊手<br>海上的勇敢戰士<br>波音列島修行歸來</p>
+                </div>
+            </div>
+
+            <div class="member-item align-right">
+                <div class="member-info">
+                    <h3>賓什莫克·香吉士</h3>
+                    <p>草帽海賊團廚師<br>黑腳、惡魔風腳<br>尋找 All Blue</p>
+                </div>
+                <div class="avatar-circle">
+                    <img src="圖片/香吉士.JPG" alt="香吉士" class="avatar-clickable" data-bounty="圖片/香吉士懸賞.jpg" role="button" tabindex="0">
+                </div>
+            </div>
+
+            <div class="member-item align-left">
+                <div class="avatar-circle">
+                    <img src="圖片/娜美.jpg" alt="娜美" class="avatar-clickable" data-bounty="圖片/娜美懸賞.jpg" role="button" tabindex="0">
+                </div>
+                <div class="member-info">
+                    <h3>娜美</h3>
+                    <p>草帽海賊團航海士<br>天候棒使用者<br>繪製全世界地圖</p>
+                </div>
+            </div>
+
+            <div class="member-item align-right">
+                <div class="member-info">
+                    <h3>多尼多尼·喬巴</h3>
+                    <p>草帽海賊團船醫<br>人人果實能力者<br>萬能藥的開發者</p>
+                </div>
+                <div class="avatar-circle">
+                    <img src="圖片/喬巴.JPG" alt="喬巴" class="avatar-clickable" data-bounty="圖片/喬巴懸賞.jpg" role="button" tabindex="0">
+                </div>
+            </div>
+
+            <div class="member-item align-left">
+                <div class="avatar-circle">
+                    <img src="圖片/羅賓.JPG" alt="妮可·羅賓" class="avatar-clickable" data-bounty="圖片/羅賓懸賞.jpg" data-bounty-scale="1.9" role="button" tabindex="0">
+                </div>
+                <div class="member-info">
+                    <h3>妮可·羅賓</h3>
+                    <p>草帽海賊團考古學家<br>花花果實能力者<br>解開歷史本文</p>
+                </div>
+            </div>
+
+            <div class="member-item align-right">
+                <div class="member-info">
+                    <h3>佛朗基</h3>
+                    <p>草帽海賊團船匠<br>改造人<br>夢想之船桑尼號</p>
+                </div>
+                <div class="avatar-circle">
+                    <img src="圖片/佛朗基.JPG" alt="佛朗基" class="avatar-clickable" data-bounty="圖片/佛朗基懸賞.jpg" role="button" tabindex="0">
+                </div>
+            </div>
+
+            <div class="member-item align-left">
+                <div class="avatar-circle">
+                    <img src="圖片/布魯克.JPG" alt="布魯克" class="avatar-clickable" data-bounty="圖片/布魯克懸賞.jpg" role="button" tabindex="0">
+                </div>
+                <div class="member-info">
+                    <h3>布魯克</h3>
+                    <p>草帽海賊團音樂家<br>黃泉果實能力者<br>重逢拉布</p>
+                </div>
+            </div>
+
+            <div class="member-item align-right">
+                <div class="member-info">
+                    <h3>吉貝爾</h3>
+                    <p>草帽海賊團舵手<br>魚人空手道達人<br>魚人與人類的橋樑</p>
+                </div>
+                <div class="avatar-circle">
+                    <img src="圖片/吉貝爾.JPG" alt="甚平" class="avatar-clickable" data-bounty="圖片/吉貝爾懸賞.jpg" role="button" tabindex="0">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <h2 id="end">航行終點</h2>
+        <div class="footer-logo">
+            <img src="圖片/one.png" alt="one.png">
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="回到最上方">↑</button>
+</body>
+    <script src="script.js"></script>
+</html>
